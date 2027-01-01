@@ -20,10 +20,22 @@ function sum(num1: number, num2: number): number {
 
 console.log(`sum ${sum(5, 6)}`)
 
-
 // return true or false based on user is 18
-const ageVr = (age: number): boolean => {
+const isLegal = (age: number): boolean => {
     return age >= 18 ? true : false
 }
 
-console.log(ageVr(19))
+console.log(isLegal(19))
+
+
+// function that take function as argument and run afte 2 sec
+// aa: () => void) new way of giving type in ts
+//  it means aa is function that expect no parameter and its return type is void 
+// ❌ we cant write aa : void or aa : number
+function runAfter2Sc(aa: () => void) {
+    setTimeout(aa, 2000);
+}
+function aa() : void{
+    console.log(`Ran after 2 sec`)
+}
+runAfter2Sc(aa)
