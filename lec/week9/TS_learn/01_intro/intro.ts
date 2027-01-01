@@ -4,8 +4,9 @@ let n: number;
 // n = "Hari"
 // console.log(x)
 
-function greet(name: string): void {
+// function with greet
+function greet(name: string, age: number, city: string): void {
   console.log(`hello ${name} jii`);
 }
 
-greet("Shawarma");
+greet("Shawarma", 36, "24th avenue gaur city");
