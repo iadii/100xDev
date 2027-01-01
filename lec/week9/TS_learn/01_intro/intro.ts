@@ -11,9 +11,9 @@ function greet(name: string, age: number, city: string): void {
 
 greet("Shawarma", 36, "24th avenue gaur city");
 
-
+// type inference -> when inputs are in number then TS automatically know return type will be number
+// though it is good practice to explicitly give type  
 // summation
-
 function sum(num1: number, num2: number): number {
     return num1 + num2
 }
