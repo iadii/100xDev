@@ -1,1 +1,1 @@
-{"version":"7.1.2","root":["./intro.ts"],"packageJsons":["./package.json"]}
+{"version":"7.1.2","root":["./src/intro.ts"],"packageJsons":["./package.json"]}

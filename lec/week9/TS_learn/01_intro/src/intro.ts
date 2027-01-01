@@ -39,3 +39,12 @@ function aa() : void{
     console.log(`Ran after 2 sec`)
 }
 runAfter2Sc(aa)
+
+// rootDir -> where our TS code will be there
+// outDir -> where JS file will build form TS
+// for better project structure
+
+// "noImplicitAny": true -> TS has another type i.e "any"
+// TS do have type inference that automatically choose the type 
+// it Prevents TS to implicitly inferred any
+// however if we give explicitly then it will get successfully build
